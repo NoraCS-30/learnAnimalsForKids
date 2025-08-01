@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/off_white"
+        android:padding="10dp">
+        <LinearLayout
+            android:id="@+id/linear_layout_color"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginStart="60dp"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/name_of_animals"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:layout_marginStart="100dp"
+                android:fontFamily="@font/font_bold"
+                android:textColor="@color/black"
+                android:text="Ainmals" />
+
+            <TextView
+                android:id="@+id/simple_decription_of_animals"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:layout_marginEnd="10dp"
+                android:maxLines="6"
+                android:layout_marginStart="100dp"
+                android:fontFamily="@font/font"
+                android:textColor="@color/black"
+                android:text="decription_of_ainmals" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/image_of_Animals"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_gravity="start|center_vertical"
+            tools:srcCompat="@tools:sample/avatars" />
+    </FrameLayout>
+
+</androidx.cardview.widget.CardView>
